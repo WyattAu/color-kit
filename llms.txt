@@ -1,0 +1,14 @@
+# color-kit
+
+> Colour science leaf for Rust: linear-sRGB core, Oklab/OkLCH, WCAG 2.1 AA contrast, perceptual lightness contrast, dichromat simulation, deterministic quantisation. no_std. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [color-kit](https://docs.rs/color-kit): v0.1.1, Colour science leaf for Rust: linear-sRGB core, Oklab/OkLCH, WCAG 2.1 AA contrast, perceptual lightness contrast, dichromat simulation, deterministic quantisation. no_std
+
+## Docs
+
+- [color-kit site](https://color-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/color-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
