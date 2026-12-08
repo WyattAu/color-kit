@@ -4,7 +4,7 @@
 
 ## Crates
 
-- [color-kit](https://docs.rs/color-kit): v0.1.1, Colour science leaf for Rust: linear-sRGB core, Oklab/OkLCH, WCAG 2.1 AA contrast, perceptual lightness contrast, dichromat simulation, deterministic quantisation. no_std
+- [color-kit](https://docs.rs/color-kit): v0.1.2, Colour science leaf for Rust: linear-sRGB core, Oklab/OkLCH, WCAG 2.1 AA contrast, perceptual lightness contrast, dichromat simulation, deterministic quantisation. no_std
 
 ## Docs
 
