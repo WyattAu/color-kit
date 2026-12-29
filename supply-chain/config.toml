@@ -4,19 +4,14 @@
 [cargo-vet]
 version = "0.10"
 
+[imports.mozilla]
+url = "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml"
+
 [policy.color-kit]
 audit-as-crates-io = true
 
 [[exemptions.autocfg]]
 version = "1.5.1"
-criteria = "safe-to-run"
-
-[[exemptions.bit-set]]
-version = "0.11.1"
-criteria = "safe-to-run"
-
-[[exemptions.bit-vec]]
-version = "0.10.1"
 criteria = "safe-to-run"
 
 [[exemptions.bitflags]]
@@ -47,22 +42,6 @@ criteria = "safe-to-run"
 version = "0.10.2"
 criteria = "safe-to-run"
 
-[[exemptions.color-kit]]
-version = "0.1.0"
-criteria = "safe-to-deploy"
-
-[[exemptions.color-kit]]
-version = "0.1.1"
-criteria = "safe-to-deploy"
-
-[[exemptions.core_detect]]
-version = "1.0.0"
-criteria = "safe-to-run"
-
-[[exemptions.cpufeatures]]
-version = "0.3.1"
-criteria = "safe-to-run"
-
 [[exemptions.equivalent]]
 version = "1.0.3"
 criteria = "safe-to-run"
@@ -73,10 +52,6 @@ criteria = "safe-to-run"
 
 [[exemptions.fastrand]]
 version = "2.5.0"
-criteria = "safe-to-run"
-
-[[exemptions.fnv]]
-version = "1.0.7"
 criteria = "safe-to-run"
 
 [[exemptions.getrandom]]
@@ -156,27 +131,11 @@ version = "0.8.11"
 criteria = "safe-to-run"
 
 [[exemptions.rustix]]
-version = "1.1.5"
-criteria = "safe-to-run"
-
-[[exemptions.rustix]]
 version = "1.1.6"
 criteria = "safe-to-run"
 
 [[exemptions.rusty-fork]]
 version = "0.3.1"
-criteria = "safe-to-run"
-
-[[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-run"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
 criteria = "safe-to-run"
 
 [[exemptions.syn]]
